@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 192" width="100%" height="auto" role="img" aria-label="Shubh Sareen, Applied AI and ML Systems at IIT Bombay">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="191" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="880" height="192" fill="#121418"/>
+    <rect x="0" y="0" width="880" height="4" fill="#5c7ff2"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="191" rx="4" fill="none" stroke="#282c34" stroke-width="1"/>
+
+  <text x="40" y="36" fill="#9ca19c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.2">IIT BOMBAY · AI/ML TEAM LEAD</text>
+
+  <text x="40" y="78" fill="#f4f5f3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Shubh Sareen</text>
+
+  <text x="40" y="108" fill="#b8bcb6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">I build ML systems, inference engines, and applied AI pipelines.</text>
+
+  <line x1="40" y1="138" x2="544" y2="138" stroke="#282c34" stroke-width="1"/>
+
+  <text x="40" y="164" fill="#7c9bff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">95% lower diagram cost<tspan fill="#5c616a" font-weight="400">  ·  </tspan>96.1% mAP50<tspan fill="#5c616a" font-weight="400">  ·  </tspan>&lt;4% paged KV waste</text>
+
+  <line x1="576" y1="24" x2="576" y2="168" stroke="#282c34" stroke-width="1"/>
+
+  <g transform="translate(604, 26)">
+    <text x="0" y="10" fill="#9ca19c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">PAGED KV POOL · 16-TOK BLOCKS</text>
+
+    <g transform="translate(0, 22)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle">
+      <rect x="0" y="0" width="44" height="24" fill="#4668db"/><text x="22" y="15.5" fill="#f4f5f3">×2</text>
+      <rect x="48" y="0" width="44" height="24" fill="#4668db"/><text x="70" y="15.5" fill="#f4f5f3">×2</text>
+      <rect x="96" y="0" width="44" height="24" fill="#4668db"/><text x="118" y="15.5" fill="#f4f5f3">×2</text>
+      <rect x="144" y="0" width="44" height="24" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="166" y="15.5" fill="#8ea8ff">A</text>
+      <rect x="192" y="0" width="44" height="24" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="214" y="15.5" fill="#8ea8ff">A</text>
+
+      <rect x="0" y="28" width="44" height="24" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="22" y="43.5" fill="#8ea8ff">A</text>
+      <rect x="48" y="28" width="44" height="24" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="70" y="43.5" fill="#8ea8ff">B</text>
+      <rect x="96" y="28" width="44" height="24" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="118" y="43.5" fill="#8ea8ff">B</text>
+      <rect x="144" y="28" width="44" height="24" fill="#2b2114" stroke="#d97706" stroke-width="1"/><text x="166" y="43.5" fill="#f59e0b">W</text>
+      <rect x="192" y="28" width="44" height="24" fill="#2b2114" stroke="#d97706" stroke-width="1"/><text x="214" y="43.5" fill="#f59e0b">W</text>
+
+      <rect x="0" y="56" width="44" height="24" fill="#121418" stroke="#282c34" stroke-width="1"/>
+      <rect x="48" y="56" width="44" height="24" fill="#121418" stroke="#282c34" stroke-width="1"/>
+      <rect x="96" y="56" width="44" height="24" fill="#121418" stroke="#282c34" stroke-width="1"/>
+      <rect x="144" y="56" width="44" height="24" fill="#121418" stroke="#282c34" stroke-width="1"/>
+      <rect x="192" y="56" width="44" height="24" fill="#121418" stroke="#282c34" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(0, 124)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#9ca19c">
+      <rect x="0" y="-7" width="8" height="8" fill="#4668db"/><text x="13" y="0">shared</text>
+      <rect x="64" y="-7" width="8" height="8" fill="#1a2238" stroke="#5c7ff2" stroke-width="1"/><text x="77" y="0">active</text>
+      <rect x="128" y="-7" width="8" height="8" fill="#2b2114" stroke="#d97706" stroke-width="1"/><text x="141" y="0">warm</text>
+      <rect x="182" y="-7" width="8" height="8" fill="#121418" stroke="#282c34" stroke-width="1"/><text x="195" y="0">free</text>
+    </g>
+  </g>
+</svg>
