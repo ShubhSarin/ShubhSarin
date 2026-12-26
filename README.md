@@ -25,7 +25,7 @@ IIT Bombay undergrad and AI/ML Team Lead. I let models handle text and move brit
       <sub>PyTorch · PagedAttention · FastAPI</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Autonise</strong> &nbsp;·&nbsp; <a href="https://autonise.com/doubts">Doubts ↗</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhSarin/doclayout-finetune">YOLO</a><br/>
+      <strong>Autonise</strong> &nbsp;·&nbsp; <a href="https://autonise.com/doubts">Doubts ↗</a> &nbsp;·&nbsp; YOLO (private)<br/>
       <sub>Applied ML Internship · 95% lower cost · 96.1% mAP50</sub><br/><br/>
       Replaced raw SVG with Python/Matplotlib helpers and RDKit, shipped pairwise difficulty ranking, and fine-tuned YOLOv10 on 33K exam pages (88.9% mAP50-95) with human box review.<br/><br/>
       <sub>Qwen · RDKit · YOLOv10 · Django · MongoDB</sub>
